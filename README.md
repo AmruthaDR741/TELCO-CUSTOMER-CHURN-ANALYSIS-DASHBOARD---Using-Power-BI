@@ -58,6 +58,9 @@ The dataset contains customer information, including:
 5. Design interactive dashboard.
 6. Analyze customer churn patterns.
 
+   <img width="1278" height="711" alt="dashboard png" src="https://github.com/user-attachments/assets/c5a8141a-40e8-4ac6-8203-c16c6b202f2e" />
+
+
 
  📌 Future Improvements
 - Predict customer churn using Machine Learning.
